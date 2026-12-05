@@ -1,0 +1,21 @@
+{
+    "name": "adviento-tutoriales",
+    "version": "1.0.0",
+    "description": "Mision Adviento",
+    "dependencies": {
+        "core": "*"
+    },
+    "files": [
+        "zona0-v3.md",
+        "zona1-v3.md",
+        "zona2-v3.md",
+        "zona3-v3.md",
+        "zona4-v3.md",
+        "zona5-v3.md",
+        "zona6-v3.md"
+    ],
+    "supportedTargets": [
+        "minecraft"
+    ],
+    "preferredEditor": "blocksprj"
+}

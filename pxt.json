@@ -1,0 +1,33 @@
+{
+    "name": "minecraft-aventuras-tutoriales",
+    "version": "1.0.0",
+    "description": "Tutoriales de Code Builder de las aventuras de Minecraft Education",
+    "dependencies": {
+        "core": "*"
+    },
+    "files": [
+        "README.md",
+        "adviento/zona0-v3.md",
+        "adviento/zona1-v3.md",
+        "adviento/zona2-v3.md",
+        "adviento/zona3-v3.md",
+        "adviento/zona4-v3.md",
+        "adviento/zona5-v3.md",
+        "adviento/zona6-v3.md",
+        "carnaval/zona0-v1.md",
+        "carnaval/zona1-v1.md",
+        "carnaval/zona2-v1.md",
+        "carnaval/zona3-v1.md",
+        "espacio/zona0-v1.md",
+        "espacio/zona1-v1.md",
+        "espacio/zona2-v1.md",
+        "espacio/zona3-v1.md",
+        "espacio/zona4-v1.md",
+        "espacio/zona5-v1.md",
+        "espacio/zona6-v1.md"
+    ],
+    "supportedTargets": [
+        "minecraft"
+    ],
+    "preferredEditor": "blocksprj"
+}

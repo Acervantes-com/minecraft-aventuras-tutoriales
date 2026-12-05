@@ -1,0 +1,21 @@
+{
+    "name": "espacio-tutoriales",
+    "version": "1.0.0",
+    "description": "Mision Estacion Nebulosa",
+    "dependencies": {
+        "core": "*"
+    },
+    "files": [
+        "zona0-v1.md",
+        "zona1-v1.md",
+        "zona2-v1.md",
+        "zona3-v1.md",
+        "zona4-v1.md",
+        "zona5-v1.md",
+        "zona6-v1.md"
+    ],
+    "supportedTargets": [
+        "minecraft"
+    ],
+    "preferredEditor": "blocksprj"
+}
