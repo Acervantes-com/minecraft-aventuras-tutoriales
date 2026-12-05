@@ -1,8 +1,7 @@
-# Aventuras de Minecraft Education - tutoriales de Code Builder
+# Minecraft Education adventures - Code Builder tutorials
 
-Tutoriales de MakeCode que cada mundo abre en Code Builder al entrar en cada zona.
-Una carpeta por aventura. Generados automaticamente; no editar a mano.
+One folder per adventure. Generated; do not edit by hand.
 
-- **Mision Adviento** (`adviento/`)
-- **Mision Carnaval** (`carnaval/`)
-- **Mision Estacion Nebulosa** (`espacio/`)
+- `adviento/` (7 files)
+- `carnaval/` (4 files)
+- `espacio/` (7 files)

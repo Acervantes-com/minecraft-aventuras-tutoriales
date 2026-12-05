@@ -1,7 +1,7 @@
 {
-    "name": "minecraft-aventuras-tutoriales",
+    "name": "tutorials_repo",
     "version": "1.0.0",
-    "description": "Tutoriales de Code Builder de las aventuras de Minecraft Education",
+    "description": "Minecraft Education adventures - Code Builder tutorials",
     "dependencies": {
         "core": "*"
     },
